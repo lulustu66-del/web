@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../tue."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "tue."
+	}
+}
